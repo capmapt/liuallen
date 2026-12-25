@@ -1,0 +1,78 @@
+{
+  "en": [
+    {
+      "path": "/essays/the-last-generation-to-age-en",
+      "cover": "/essays/the-last-generation-to-age/00.webp",
+      "title": "Will We Be the Last Generation That Has to Grow Old?",
+      "summary": "On Christmas morning, I caught myself haggling with a chatbot about my chances of living longer. Then I did the math on how old my son would be in 2050.",
+      "alt": "A father and son under the stars above Silicon Valley",
+      "meta": "Life · 10 min read",
+      "date": "2026-12-25"
+    },
+    {
+      "path": "/essays/how-many-people-does-an-ai-company-need-en",
+      "cover": "/essays/how-many-people-does-an-ai-company-need/00.webp",
+      "title": "How Many People Does an AI Company Really Need?",
+      "summary": "If somebody offered me a hundred AI agents for free, I’d take two. Running SVTR has changed how I think about hiring, reviewing work, and letting go.",
+      "alt": "A founder and several empty chairs in a Silicon Valley office at dawn",
+      "meta": "Building · 6 min read",
+      "date": "2026-12-25"
+    },
+    {
+      "path": "/essays/investing-in-ai-infrastructure-en",
+      "cover": "/essays/investing-in-ai-infrastructure/00.webp",
+      "title": "How I’d Invest in AI Infrastructure Today",
+      "summary": "If model prices fall 90 percent on Monday, what goes on Tuesday’s invoice? How my time in venture capital, at AWS, and running SVTR shapes the questions I ask.",
+      "alt": "An engineer in a long aisle of server racks",
+      "meta": "Investing · 7 min read",
+      "date": "2026-12-25"
+    },
+    {
+      "path": "/essays/why-great-founders-find-each-other-en",
+      "cover": "/essays/why-great-founders-find-each-other/00.webp",
+      "title": "Why Great Founders Find Each Other",
+      "summary": "A founder visiting CES has forty minutes for dinner. Who should sit next to him? A question about Silicon Valley, Shenzhen, and the value of meeting twice.",
+      "alt": "Founders talking over dinner in a Palo Alto backyard",
+      "meta": "Ecosystems · 6 min read",
+      "date": "2026-12-25"
+    }
+  ],
+  "zh": [
+    {
+      "path": "/essays/the-last-generation-to-age",
+      "cover": "/essays/the-last-generation-to-age/00.webp",
+      "title": "我们会是最后一代必须衰老的人类吗？",
+      "summary": "我问 AI，我们这一代人赶得上长寿技术的突破吗？它给了个概率，我嫌低。聊到最后，我算了算，到了 2050 年，儿子也才三十四岁。",
+      "alt": "硅谷星空下并肩坐着的父子",
+      "meta": "生活 · 10 分钟",
+      "date": "2026-12-25"
+    },
+    {
+      "path": "/essays/how-many-people-does-an-ai-company-need",
+      "cover": "/essays/how-many-people-does-an-ai-company-need/00.webp",
+      "title": "一家 AI 公司究竟需要多少人？",
+      "summary": "假如有人免费送我一百个 AI Agent，我大概先领两个。在 SVTR，最难安排的是第二天早上谁来看它们干了一晚上的活。",
+      "alt": "清晨的硅谷办公室，一位创始人和几张空椅子",
+      "meta": "创业 · 6 分钟",
+      "date": "2026-12-25"
+    },
+    {
+      "path": "/essays/investing-in-ai-infrastructure",
+      "cover": "/essays/investing-in-ai-infrastructure/00.webp",
+      "title": "如果今天重新投资 AI 基础设施",
+      "summary": "模型厂商周一宣布降价九成。周二，帮客户省钱的创业公司该开多少钱的发票？从 AWS 到 SVTR，我在三个位置上算过这笔账。",
+      "alt": "工程师站在两排服务器之间",
+      "meta": "投资 · 6 分钟",
+      "date": "2026-12-25"
+    },
+    {
+      "path": "/essays/why-great-founders-find-each-other",
+      "cover": "/essays/why-great-founders-find-each-other/00.webp",
+      "title": "为什么优秀的创业者总是聚在一起？",
+      "summary": "一位从深圳来 CES 的硬件创始人只有四十分钟，谁该坐他旁边？聊聊在硅谷做 SVTR，我为什么越来越在意第二次见面。",
+      "alt": "硅谷黄昏，创业者在后院长桌旁交谈",
+      "meta": "创业生态 · 6 分钟",
+      "date": "2026-12-25"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "the-last-generation-to-age",
+    "topic": "Life",
+    "date": "2026-12-25",
+    "zh": {
+      "title": "我们会是最后一代必须衰老的人类吗？",
+      "summary": "我问 AI，我们这一代人赶得上长寿技术的突破吗？它给了个概率，我嫌低。聊到最后，我算了算，到了 2050 年，儿子也才三十四岁。",
+      "alt": "硅谷星空下并肩坐着的父子",
+      "sources": "<li id=\"r1\"><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12353801/\">《自然医学》2025 · Rentosertib 治疗特发性肺纤维化的Ⅱa期随机试验</a></li><li id=\"r2\"><a href=\"https://www.nature.com/articles/s43587-022-00357-y\">《自然·衰老》2023 · CALERIE 试验与三种表观遗传衰老指标</a></li><li id=\"r3\"><a href=\"https://pubmed.ncbi.nlm.nih.gov/33733076/\">iScience 2021 · 章鱼疼痛体验的行为与神经生理证据</a></li><li id=\"r4\"><a href=\"https://simulation-argument.com/simulation/\">Nick Bostrom 2003 · Are You Living in a Computer Simulation?</a></li>",
+      "credit": "本文由我与 AI 的对话整理而成，写作与配图使用了 AI 工具。"
+    },
+    "en": {
+      "title": "Will We Be the Last Generation That Has to Grow Old?",
+      "summary": "On Christmas morning, I caught myself haggling with a chatbot about my chances of living longer. Then I did the math on how old my son would be in 2050.",
+      "alt": "A father and son under the stars above Silicon Valley",
+      "sources": "<li id=\"r1\"><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12353801/\"><em>Nature Medicine</em> (2025). Phase 2a trial of rentosertib for idiopathic pulmonary fibrosis.</a></li><li id=\"r2\"><a href=\"https://www.nature.com/articles/s43587-022-00357-y\"><em>Nature Aging</em> (2023). Calorie restriction and DNA methylation measures of aging in the CALERIE trial.</a></li><li id=\"r3\"><a href=\"https://pubmed.ncbi.nlm.nih.gov/33733076/\"><em>iScience</em> (2021). Behavioral and neurophysiological evidence suggests affective pain experience in octopus.</a></li><li id=\"r4\"><a href=\"https://simulation-argument.com/simulation/\">Nick Bostrom (2003). Are You Living in a Computer Simulation?</a></li>",
+      "credit": "This essay grew out of a conversation with AI. I used AI to help write and translate it and to create the illustrations."
+    }
+  },
+  {
+    "slug": "how-many-people-does-an-ai-company-need",
+    "topic": "Building",
+    "date": "2026-12-25",
+    "zh": {
+      "title": "一家 AI 公司究竟需要多少人？",
+      "summary": "假如有人免费送我一百个 AI Agent，我大概先领两个。在 SVTR，最难安排的是第二天早上谁来看它们干了一晚上的活。",
+      "alt": "清晨的硅谷办公室，一位创始人和几张空椅子",
+      "sources": "<li id=\"r1\"><a href=\"https://svtr.ai/zh/\">SVTR 创投库与研究</a></li>",
+      "credit": "本文的写作、翻译与插图均使用了 AI 工具。"
+    },
+    "en": {
+      "title": "How Many People Does an AI Company Really Need?",
+      "summary": "If somebody offered me a hundred AI agents for free, I’d take two. Running SVTR has changed how I think about hiring, reviewing work, and letting go.",
+      "alt": "A founder and several empty chairs in a Silicon Valley office at dawn",
+      "sources": "<li id=\"r1\"><a href=\"https://svtr.ai/en/\">SVTR venture database and research</a></li>",
+      "credit": "I used AI to help draft and translate this essay and to create the illustrations."
+    }
+  },
+  {
+    "slug": "investing-in-ai-infrastructure",
+    "topic": "Investing",
+    "date": "2026-12-25",
+    "zh": {
+      "title": "如果今天重新投资 AI 基础设施",
+      "summary": "模型厂商周一宣布降价九成。周二，帮客户省钱的创业公司该开多少钱的发票？从 AWS 到 SVTR，我在三个位置上算过这笔账。",
+      "alt": "工程师站在两排服务器之间",
+      "sources": "<li id=\"r1\"><a href=\"https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf#page=29\">斯坦福大学《2025 AI Index》· 推理价格与模型表现</a></li><li id=\"r2\"><a href=\"https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-plan-consistent-view.html\">Amazon EMR 文档 · EMRFS 一致视图</a></li>",
+      "credit": "本文的写作、翻译与插图均使用了 AI 工具。"
+    },
+    "en": {
+      "title": "How I’d Invest in AI Infrastructure Today",
+      "summary": "If model prices fall 90 percent on Monday, what goes on Tuesday’s invoice? How my time in venture capital, at AWS, and running SVTR shapes the questions I ask.",
+      "alt": "An engineer in a long aisle of server racks",
+      "sources": "<li id=\"r1\"><a href=\"https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf#page=29\">Stanford HAI, 2025 AI Index Report · Inference prices at a fixed performance level</a></li><li id=\"r2\"><a href=\"https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-plan-consistent-view.html\">Amazon EMR documentation · EMRFS Consistent View</a></li>",
+      "credit": "I used AI to help draft and translate this essay and to create the illustrations."
+    }
+  },
+  {
+    "slug": "why-great-founders-find-each-other",
+    "topic": "Ecosystems",
+    "date": "2026-12-25",
+    "zh": {
+      "title": "为什么优秀的创业者总是聚在一起？",
+      "summary": "一位从深圳来 CES 的硬件创始人只有四十分钟，谁该坐他旁边？聊聊在硅谷做 SVTR，我为什么越来越在意第二次见面。",
+      "alt": "硅谷黄昏，创业者在后院长桌旁交谈",
+      "sources": "<li id=\"r1\"><a href=\"https://svtr.ai/zh/articles/ces-2027-open-sessions\">SVTR · 从 CES 到硅谷，两场活动的安排</a></li>",
+      "credit": "本文的写作、翻译与插图均使用了 AI 工具。"
+    },
+    "en": {
+      "title": "Why Great Founders Find Each Other",
+      "summary": "A founder visiting CES has forty minutes for dinner. Who should sit next to him? A question about Silicon Valley, Shenzhen, and the value of meeting twice.",
+      "alt": "Founders talking over dinner in a Palo Alto backyard",
+      "sources": "<li id=\"r1\"><a href=\"https://svtr.ai/zh/articles/ces-2027-open-sessions\">SVTR’s plans for Las Vegas and Palo Alto (in Chinese)</a></li>",
+      "credit": "I used AI to help draft and translate this essay and to create the illustrations."
+    }
+  }
+]
