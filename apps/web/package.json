@@ -2,11 +2,11 @@
   "name": "web",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/journal.mjs && next dev",
+    "build": "node scripts/journal.mjs && next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "export": "next export"
+    "export": "node -e \"require('fs').accessSync('out/index.html')\""
   },
   "dependencies": {
     "next": "14.2.3",
