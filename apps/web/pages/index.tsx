@@ -116,9 +116,9 @@ const copy = {
       subtitle: 'Personal essays, market notes, and operator playbooks.',
       items: [
         {
-          title: 'Will We Be the Last Generation That Has to Age?',
-          href: '/essays/the-last-generation-to-age',
-          meta: 'Personal Essay · In Chinese · Dec 25, 2026',
+          title: 'Will We Be the Last Generation That Has to Grow Old?',
+          href: '/essays/the-last-generation-to-age-en',
+          meta: 'Personal Essay · Dec 25, 2026',
         },
         {
           title: 'How cross-border founder density compounds over time',
