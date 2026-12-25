@@ -113,8 +113,13 @@ const copy = {
     writing: {
       kicker: 'Latest writing',
       title: 'Notes from the field',
-      subtitle: 'Research briefs, market notes, and operator playbooks.',
+      subtitle: 'Personal essays, market notes, and operator playbooks.',
       items: [
+        {
+          title: 'Will We Be the Last Generation That Has to Age?',
+          href: '/essays/the-last-generation-to-age',
+          meta: 'Personal Essay · In Chinese · Dec 25, 2026',
+        },
         {
           title: 'How cross-border founder density compounds over time',
           href: '/writing',
@@ -251,8 +256,13 @@ const copy = {
     writing: {
       kicker: '最新写作',
       title: '一线笔记',
-      subtitle: '研究简报、市场观察与运营方法。',
+      subtitle: '个人随笔、市场观察与运营方法。',
       items: [
+        {
+          title: '我们会是最后一代必须衰老的人类吗？',
+          href: '/essays/the-last-generation-to-age',
+          meta: '随笔 · 2026 年 12 月 25 日',
+        },
         {
           title: '跨境创业者密度如何形成复利',
           href: '/writing',
